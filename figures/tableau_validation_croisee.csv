@@ -1,0 +1,5 @@
+Modèle,Accuracy,Accuracy équilibrée,Précision macro,Rappel macro,F1 macro (moy),F1 macro (écart-type),F1 pondéré,MCC,Kappa,ROC-AUC,Temps d'entraînement (s),Temps de prédiction (s)
+Random Forest (poids),0.9999,1.0,0.9842,1.0,0.9916,0.0103,0.9999,0.9999,0.9999,1.0,0.6297,0.0911
+Random Forest + SMOTE,0.9999,1.0,0.9842,1.0,0.9916,0.0103,0.9999,0.9999,0.9999,1.0,1.0045,0.0916
+k-NN,0.9996,0.9736,0.9313,0.9736,0.9479,0.0199,0.9996,0.9992,0.9992,0.9999,0.0117,0.4379
+Régression logistique,0.9994,0.9996,0.8831,0.9996,0.9279,0.02,0.9994,0.9988,0.9988,1.0,0.1259,0.022

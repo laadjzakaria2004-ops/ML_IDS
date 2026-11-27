@@ -1,0 +1,102 @@
+{
+  "nettoyage": {
+    "lignes_brutes": 2830743,
+    "distribution_brute": {
+      "BENIGN": 2273097,
+      "DoS Hulk": 231073,
+      "PortScan": 158930,
+      "DDoS": 128027,
+      "DoS GoldenEye": 10293,
+      "FTP-Patator": 7938,
+      "SSH-Patator": 5897,
+      "DoS slowloris": 5796,
+      "DoS Slowhttptest": 5499,
+      "Web Attack": 2180,
+      "Bot": 1966,
+      "Infiltration": 36,
+      "Heartbleed": 11
+    },
+    "apres_inf_nan": 2827876,
+    "apres_doublons": 2520798,
+    "colonnes_constantes": [
+      "Bwd PSH Flags",
+      "Bwd URG Flags",
+      "Fwd Avg Bytes/Bulk",
+      "Fwd Avg Packets/Bulk",
+      "Fwd Avg Bulk Rate",
+      "Bwd Avg Bytes/Bulk",
+      "Bwd Avg Packets/Bulk",
+      "Bwd Avg Bulk Rate"
+    ],
+    "colonnes_dupliquees": [
+      "SYN Flag Count",
+      "CWE Flag Count",
+      "Fwd Header Length.1",
+      "Subflow Fwd Packets",
+      "Subflow Bwd Packets"
+    ],
+    "nb_variables": 65,
+    "distribution_nettoyee": {
+      "BENIGN": 2095057,
+      "DoS Hulk": 172846,
+      "DDoS": 128014,
+      "PortScan": 90694,
+      "DoS GoldenEye": 10286,
+      "FTP-Patator": 5931,
+      "DoS slowloris": 5385,
+      "DoS Slowhttptest": 5228,
+      "SSH-Patator": 3219,
+      "Web Attack": 2143,
+      "Bot": 1948,
+      "Infiltration": 36,
+      "Heartbleed": 11
+    }
+  },
+  "variables_retenues": [
+    "Destination Port",
+    "Init_Win_bytes_backward",
+    "Fwd Packet Length Max",
+    "Bwd Packet Length Max",
+    "Packet Length Mean",
+    "Bwd Packets/s",
+    "Total Length of Fwd Packets",
+    "Max Packet Length",
+    "Fwd Header Length",
+    "Packet Length Variance",
+    "Init_Win_bytes_forward",
+    "Flow Duration",
+    "Total Fwd Packets",
+    "Bwd IAT Total",
+    "Fwd Packet Length Mean",
+    "Flow IAT Mean",
+    "Flow Packets/s",
+    "Fwd IAT Std",
+    "Flow IAT Max",
+    "Flow IAT Std",
+    "Fwd IAT Mean",
+    "Flow Bytes/s",
+    "Bwd Packet Length Min",
+    "PSH Flag Count",
+    "Active Min"
+  ],
+  "meilleur_modele": [
+    "XGBoost",
+    "weights"
+  ],
+  "metriques_test": {
+    "f1_macro": 0.8272651262979736,
+    "f1_pondere": 0.9913430029520318,
+    "pr_auc_macro": 0.929398526049132,
+    "taux_faux_positifs": 0.012029886176688655,
+    "taux_detection_attaques": 0.9993110035859132,
+    "faux_negatifs": 88,
+    "faux_positifs": 7561,
+    "temps_inference_us_par_flux": 4.615650000050664
+  },
+  "verifications": {
+    "doublons_train_test": 9746,
+    "f1_macro_sans_DestinationPort": 0.7341981598217332,
+    "f1_macro_arbre_profondeur_3": 0.12113975849406654,
+    "f1_macro_modele_final": 0.8272651262979736
+  }
+}
